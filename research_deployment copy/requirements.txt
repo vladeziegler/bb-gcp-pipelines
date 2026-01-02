@@ -1,0 +1,19 @@
+# Web Service
+fastapi
+uvicorn[standard]
+
+# AI / External Services
+google-generativeai
+httpx
+pydantic
+
+# Web Scraping
+crawl4ai
+playwright
+
+# Database
+supabase>=2.0.0
+
+# Utilities
+python-dotenv
+numpy

@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+google-generativeai
+beautifulsoup4
+lxml
+crawl4ai
+playwright
+google-auth
+supabase>=2.0.0
